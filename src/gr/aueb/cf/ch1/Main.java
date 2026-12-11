@@ -5,7 +5,9 @@ public class Main {
     public static void main(String[] args) {
 
         System.out.println("Coding Factory");
-        System.out.println("Welcome to Java programming.");
+
+        // JavaScript
+        System.out.println("Welcome to JavaScript programming.");
         System.out.println("Join us and learn Java programming.");
     }
 
